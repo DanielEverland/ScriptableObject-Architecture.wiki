@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 References are how we expose fields in MonoBehaviour scripts that allow us to assign a variable ScriptableObject. They're wrapped in a separate class because you can also choose not to use a ScriptableObject at all, and instead write a constant value in the inspector.
 
 This is the default view, which allows us to assign a [Variable](https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/Variables).
@@ -15,7 +15,7 @@ You can click on the icon to the left of the field to change state.
 
 
 
-## Script Reference
+# Script Reference
 To create a Reference field in your MonoBehaviour script, simply declare it like you would any other field
 
 ```csharp
@@ -37,7 +37,7 @@ T Value { get; set; }
 
 
 
-## FAQ
+# FAQ
 **1. Why does the reference not have an implicit operator so you don't have to reference its value directly?**
 It's true that having the implicit operator would be nice for cases like this
 
