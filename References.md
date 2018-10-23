@@ -13,6 +13,8 @@ You can click on the icon to the left of the field to change state.
 
 ![](https://i.imgur.com/eZ76Mtq.png)
 
+
+
 ## Script Reference
 To create a Reference field in your MonoBehaviour script, simply declare it like you would any other field
 
@@ -32,6 +34,8 @@ You don't have to care whether the Reference is using a constant or a variable, 
 ```csharp
 T Value { get; set; }
 ```
+
+
 
 ## FAQ
 **1. Why does the reference not have an implicit operator so you don't have to reference its value directly?**
