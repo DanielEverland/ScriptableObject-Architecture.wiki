@@ -12,7 +12,6 @@ IList Items { get; }
 int Count { get; }
 Type Type { get; }
 
-void Add(T)
-void Remove(T)
-```
+void Add(T);
+void Remove(T);
 ```
