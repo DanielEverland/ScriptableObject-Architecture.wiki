@@ -39,6 +39,7 @@ T Value { get; set; }
 
 # FAQ
 **1. Why does the reference not have an implicit operator so you don't have to reference its value directly?**
+
 It's true that having the implicit operator would be nice for cases like this
 
 ```csharp
