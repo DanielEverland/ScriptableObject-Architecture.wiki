@@ -1,7 +1,7 @@
 ## Introduction
 References are how we expose fields in MonoBehaviour scripts that allow us to assign a variable ScriptableObject. They're wrapped in a separate class because you can also choose not to use a ScriptableObject at all, and instead write a constant value in the inspector.
 
-This is the default view, which allows us to assign a Variable.
+This is the default view, which allows us to assign a [Variable](https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/Variables).
 
 ![](https://i.imgur.com/aP9rjnZ.png)
 
