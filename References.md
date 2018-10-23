@@ -55,7 +55,7 @@ FloatReference maxHealth;
 FloatReference currentHealth;
 
 //We want to start off by ensuring currentHealth is set to maxHealth,
-//    so we do the following
+    //so we do the following
 currentHealth = maxHealth;
 ```
 
