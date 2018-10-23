@@ -54,7 +54,8 @@ That wouldn't cause any issues what so ever, and looks nicer than specifically r
 FloatReference maxHealth;
 FloatReference currentHealth;
 
-//We want to start off by ensuring currentHealth is set to maxHealth, so we do the following
+//We want to start off by ensuring currentHealth is set to maxHealth,
+    so we do the following
 currentHealth = maxHealth;
 ```
 
