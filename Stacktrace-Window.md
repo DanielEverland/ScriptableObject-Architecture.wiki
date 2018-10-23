@@ -3,4 +3,4 @@ The stacktrace window offers an extra level of debuggability for events. They wi
 
 The list name will show the frame the entry was added in, the value if any is present and a short extract of the full stacktrace respectively
 
-![](https://i.imgur.com/AtxW6ya.png)
+![](https://i.imgur.com/hDlM5ar.png)
