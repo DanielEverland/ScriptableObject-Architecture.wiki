@@ -1,6 +1,8 @@
 ## Introduction
 Variable ScriptableObject's share a lot of similarities with C# variables. They can be named and contain values of different types. Since they're embedded into a ScriptableObject, which exists as an asset within Unity, modifying both the name and value is very simple and intuitive.
 
+![](https://i.imgur.com/yaSGm7a.png)
+
 ## Script Reference
 Variables have a single property and a couple of functions we can use to modify its value.
 
