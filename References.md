@@ -32,3 +32,26 @@ You don't have to care whether the Reference is using a constant or a variable, 
 ```csharp
 T Value { get; set; }
 ```
+
+## FAQ
+**1. Why does the reference not have an implicit operator so you don't have to reference its value directly?**
+It's true that having the implicit operator would be nice for cases like this
+
+```csharp
+FloatReference reference;
+float value;
+
+value = reference;
+```
+
+That wouldn't cause any issues what so ever, and looks nicer than specifically referencing the value property. Consider the following though, it's a common thing you'll encounter without even thinking about it
+
+```csharp
+FloatReference maxHealth;
+FloatReference currentHealth;
+
+//We want to start off by ensuring currentHealth is set to maxHealth, so we do the following
+currentHealth = maxHealth;
+```
+
+Looks harmless right? Thing is, the reference is an object. We didn't assign any values in the above snippet, instead we changed our currentHealth variable to reference maxHealth instead. Not only did we fail to set the value properly, we caused another bug that won't throw any exceptions. So that's why there's no conversion.
