@@ -1,7 +1,9 @@
 ## Introduction
-Runtime Sets are simply a collection of objects that are assigned during runtime. Note that the inspector is merely there for debugging purposes, and not supposed to let you drag data into the set. You can see all objects within the set, click on them to see where they are in the scene view, and even remove entries.
+Runtime Sets are simply a collection of objects
 
-![](https://i.imgur.com/XwOTd6J.png)
+Note that Unity **realy** doesn't like it if you reference scene objects in assets, and as such have made certain editor functions incompatible with them. Therefore if any object in the set is not [persistent](https://docs.unity3d.com/ScriptReference/EditorUtility.IsPersistent.html), they're disabled as you can see below, although you can still reorder, delete and click on them to see them in your scene view. Note that none of these conditions affect how they work under the hood, these precautions are merely related to the editor
+
+![](https://i.imgur.com/JwGisfD.png)
 
 ## Script Reference
 There are various ways to interact with the runtime set. Available are the following members
