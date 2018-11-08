@@ -6,7 +6,7 @@ We obviously don't want the PlayerHealth to exceed the maximum allowed health, n
 ![](https://i.imgur.com/SoLPhOh.png)
 
 ## Script Reference
-Clamped Variables inherit IClampedVariable<TType, TVariable, TReference> which contains the following members
+Clamped Variables inherit `IClampedVariable<TType, TVariable, TReference>` which contains the following members
 
 ```csharp
 TType ClampValue(TType value);
