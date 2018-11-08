@@ -6,10 +6,10 @@ We obviously don't want the PlayerHealth to exceed the maximum allowed health, n
 ![](https://i.imgur.com/SoLPhOh.png)
 
 ## Script Reference
-Since we're clamping an unknown type, it is impossible for me to make an implementation that'll definitely work with everything. I could write a relatively safe implementation of Mathf.Clamp, but if you're using any known numerical value, I've already implemented a Clamped Variable type for you, so it seemed like a bad idea to make such an assumption.
+Clamped Variables inherit IClampedVariable<TType, TVariable, TReference> which contains the following members
 
 ```csharp
-abstract TType ClampValue(TType value);
+TType ClampValue(TType value);
 ```
 
 ```csharp
