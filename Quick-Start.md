@@ -124,15 +124,17 @@ This leads us to SO-A's next concept: references. References are what allows us 
 
 We simply create a component that includes the following snippet
 
-`[SerializeField]`
-`private FloatReference currentHealth = null;`
-`[SerializeField]`
-`private FloatReference maxHealth = null;`
+```Csharp
+[SerializeField]
+private FloatReference currentHealth = null;
+[SerializeField]
+private FloatReference maxHealth = null;
 
-`private void Awake()`
-`{`
-    `currentHealth.Value = maxHealth.Value;`
-`}`
+private void Awake()
+{
+    currentHealth.Value = maxHealth.Value;
+}
+```
 
 In order to couple our assets to these values, we simply drag them into the inspector
 
