@@ -94,7 +94,6 @@ There are three ways you can install SO-A. Here's a short guide that explains th
 Throughout this tutorial I'll take you through the step-by-step instructions for using the following features of ScriptableObject-Architecture
 
 * Variables
-* Clamped Variable
 * References
 * Events
 * Typed events
@@ -105,6 +104,42 @@ This will also give you a fundamental understanding of how using scriptable obje
 In order to keep the length of this tutorial manageable, I will only describe code and concepts relating to SO-A specifically. Everything else, like how to register collisions in Unity, code snippets for code that makes the player move etc. will not be covered. The entire repository is available [in the branch called "tutorial"](https://github.com/DanielEverland/ScriptableObject-Architecture/tree/tutorial), though, in case you want to check it out.
 
 ## Creating a Player
+The first thing we're going to do is create two assets. These assets will define the maximum- and current amount of health the player has. These are both what SO-A calls 'variables', as they store data, and both will be of the type `float`. 
+
+First, we'll create the max health variable. To do so, simply right-click somewhere in your project and select Create > Variables > float.
+
+![](https://i.imgur.com/OcLxyec.png)
+
+We're going to name this asset "PlayerMaxHealth" and set its value to 100
+
+![](https://i.imgur.com/S6XzgxT.png)
+
+We're going to do the exact same thing for our players current health, but leave it blank, since it'll be managed by code.
+
+![](https://i.imgur.com/wAQXOKH.png)
+
+Great! Now we need to tie this together with some code. For now the only responsibility of this piece of code is to set the current health to maximum when the game starts, but we'll expand it later on to add more complex behaviour.
+
+This leads us to SO-A's next concept: references. References are what allows us to reference some value from our code without knowing where it comes from - all we care about is reading and writing to it, the rest is handled entirely from Unity's inspector. We're dealing with data of the type `float`, so we want to use the reference type called `FloatReference`.
+
+We simply create a component that includes the following snippet
+
+`
+[SerializeField]
+private FloatReference currentHealth = null;
+[SerializeField]
+private FloatReference maxHealth = null;
+
+private void Awake()
+{
+    currentHealth.Value = maxHealth.Value;
+}
+`
+
+In order to couple our assets to these values, we simply drag them into the inspector
+
+![](https://i.imgur.com/ZSl5tJv.gif)
+
 - Player (Variables - Max Health, Clamped Variables - Current Health, References)
 
 ## Adding a healthbar
