@@ -102,6 +102,8 @@ Throughout this tutorial I'll take you through the step-by-step instructions for
 
 This will also give you a fundamental understanding of how using scriptable objects can improve your architecture in terms of decoupling systems and debugging them.
 
+In order to keep the length of this tutorial manageable, I will only describe code and concepts relating to SO-A specifically. Everything else, like how to register collisions in Unity, code snippets for code that makes the player move etc. will not be covered. The entire repository is available [in the branch called "tutorial"](https://github.com/DanielEverland/ScriptableObject-Architecture/tree/tutorial), though, in case you want to check it out.
+
 ## Creating a Player
 - Player (Variables - Max Health, Clamped Variables - Current Health, References)
 
