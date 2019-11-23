@@ -140,6 +140,38 @@ In order to couple our assets to these values, we simply drag them into the insp
 
 ![](https://i.imgur.com/ZSl5tJv.gif)
 
+Let's move on to something more complex. We want to be able to know when the player dies, but it doesn't really make sense the variable's value every frame. Instead we're going to introduce a new concept: event listeners. Event listeners automatically subscribe to an event (or a variable, in this case), and will let you know when said event is raised. If you subscribe to a variable, the event is raised whenever the value of the variable changes.
+
+First step is to add a `GameEventListener` component to our player, which is our event listener, obviously.
+
+![](https://i.imgur.com/xEsUG3O.png)
+
+Next, we drag our current health variable into the field called "Event"
+
+![](https://i.imgur.com/a8bEqC6.gif)
+
+Alright, now we want to couple this event listener to our script. First, we create a function in our player health component the event listener can call - the important part here is that the protection level of the function is public, otherwise the event listener component won't be able to see it.
+
+```csharp
+public void HealthChanged()
+{
+}
+```
+
+Next step is to couple the event listener with this function. This step uses a Unity feature called UnityEvents, so I'll skip the details, but you basically drag the component that contains the function, and then select the function from the dropdown.
+
+![](https://i.imgur.com/iDUeRgg.gif)
+
+Last step is to add functionality to our function. If the current health is zero or below, we destroy it.
+
+```csharp
+public void HealthChanged()
+{
+    if (currentHealth.Value < 0)
+        Destroy(gameObject);
+}
+```
+
 - Player (Variables - Max Health, Clamped Variables - Current Health, References)
 
 ## Adding a healthbar
