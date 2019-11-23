@@ -176,15 +176,40 @@ Alrighty, everything's setup and done. If you did this the conventional way you 
 
 ![](https://i.imgur.com/EdOxLC4.gif)
 
-This is a very important aspect of SO-A, the ability to debug systems by manipulating them directly. We're able to test that this system works, simply by changing the values which it composes of - we're not reliant on different systems, like enemy AI, in order to make sure that player death works.
+This is a very important aspect of SO-A; the ability to debug systems by manipulating them directly. We're able to test that this system works, simply by changing the values which it composes of - we're not reliant on different systems, like enemy AI, in order to make sure that player death works.
 
 Next up: adding a healthbar.
 
 ## Adding a healthbar
-- Health UI (Events - OnDamagedEvent, decoupling)
+I've added a healthbar and made sure that it works like you'd expect
 
-## Taking damage
-- Damage Indicator (Typed event)
+![](https://i.imgur.com/6kY8aU2.gif)
+
+Time to couple this with our health value.
+
+To do this we actually only need a very simple component. The component will, every frame, calculate its fill value by dividing the current health with the maximum health.
+
+We can improve this system by only doing this calculation when the player's health changes. I'll leave that up to the reader as an assignment.
+
+```csharp
+[SerializeField]
+private Image fillImage = null;
+[SerializeField]
+private FloatReference currentHealth = null;
+[SerializeField]
+private FloatReference maxHealth = null;
+
+private void Update()
+{
+    fillImage.fillAmount = currentHealth.Value / maxHealth.Value;
+}
+```
+
+That's it! We can now test the healthbar again, but this time instead of manipulating the fill image directly, we simply manipulate the player's health in the inspector. 
+
+![](https://i.imgur.com/VefdIBl.gif)
+
+Note how versatile this is - the player doesn't even have to be present in the scene for this to work, you can test this in a scene that only contains the healthbar.
 
 ## Placing cubes
 - Placing Cubes (Runtime sets)
