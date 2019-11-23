@@ -172,7 +172,13 @@ public void HealthChanged()
 }
 ```
 
-- Player (Variables - Max Health, Clamped Variables - Current Health, References)
+Alrighty, everything's setup and done. If you did this the conventional way you would already at this point encounter an issue - there's nothing in our game that damages the player, so we're not able to test if this works. This is where SO-A's strength shows, since we're already able to test this, simply by using the inspector.
+
+![](https://i.imgur.com/EdOxLC4.gif)
+
+This is a very important aspect of SO-A, the ability to debug systems by manipulating them directly. We're able to test that this system works, simply by changing the values which it composes of - we're not reliant on different systems, like enemy AI, in order to make sure that player death works.
+
+Next up: adding a healthbar.
 
 ## Adding a healthbar
 - Health UI (Events - OnDamagedEvent, decoupling)
