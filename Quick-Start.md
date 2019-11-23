@@ -212,7 +212,7 @@ That's it! We can now test the healthbar again, but this time instead of manipul
 Note how versatile this is - the player doesn't even have to be present in the scene for this to work, you can test this in a scene that only contains the healthbar.
 
 ## Placing cubes
-Next thing we're going to do is to allow our player to place and delete cubes, and have a UI element count how many cubes there are in the game. This sounds kind of silly, but I couldn't come up with a better example ¯\_(ツ)_/¯. It teaches you the concept of runtime sets, so let's do it!
+Next thing we're going to do is to allow our player to place and delete cubes, and have a UI element count how many cubes there are in the game. This sounds kind of silly, but I couldn't come up with a better example ¯\\_(ツ)_/¯. It teaches you the concept of runtime sets, so let's do it!
 
 Once again, we're leaving out the details, you can check the repo if you're curious, but we place cubes using left mouse button and delete them using right mouse button.
 
