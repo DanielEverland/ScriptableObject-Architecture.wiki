@@ -91,10 +91,25 @@ There are three ways you can install SO-A. Here's a short guide that explains th
 # Tutorial
 **Under Construction**
 
+Throughout this tutorial I'll take you through the step-by-step instructions for using the following features of ScriptableObject-Architecture
+
+* Variables
+* Clamped Variable
+* References
+* Events
+* Typed events
+* Runtime sets
+
+This will also give you a fundamental understanding of how using scriptable objects can improve your architecture in terms of decoupling systems and debugging them.
+
+## Creating a Player
 - Player (Variables - Max Health, Clamped Variables - Current Health, References)
+
+## Adding a healthbar
 - Health UI (Events - OnDamagedEvent, decoupling)
+
+## Taking damage
 - Damage Indicator (Typed event)
 
-INCLUDE
- - Runtime sets
- - Automatic script generation
+## Placing cubes
+- Placing Cubes (Runtime sets)
