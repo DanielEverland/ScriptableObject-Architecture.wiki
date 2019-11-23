@@ -1,8 +1,7 @@
 # Table of Contents
-**Under Construction**
-* 
-*
-*
+* [Requirements](https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/Quick-Start#requirement)
+* [Installation Instructions](https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/Quick-Start#installation-instructions)
+* [Tutorial](https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/Quick-Start#tutorial)
 
 # Requirement
 The first thing you should do, is ensure your Unity editor version is compatible with SO-A. You currently need Unity version **2017.3 or higher**
