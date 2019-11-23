@@ -212,4 +212,60 @@ That's it! We can now test the healthbar again, but this time instead of manipul
 Note how versatile this is - the player doesn't even have to be present in the scene for this to work, you can test this in a scene that only contains the healthbar.
 
 ## Placing cubes
-- Placing Cubes (Runtime sets)
+Next thing we're going to do is to allow our player to place and delete cubes, and have a UI element count how many cubes there are in the game. This sounds kind of silly, but I couldn't come up with a better example ¯\_(ツ)_/¯. It teaches you the concept of runtime sets, so let's do it!
+
+Once again, we're leaving out the details, you can check the repo if you're curious, but we place cubes using left mouse button and delete them using right mouse button.
+
+![](https://i.imgur.com/B7Cg8wN.gif)
+
+Alrighty, it works! Time to add the UI functionality. First thing first, we need to introduce the concept of collections. A collection is essentially like a C# list, but which exists in the inspector. This, once again, allows you to debug systems and have them exist independently of each other.
+
+In this case we're working with GameObjects, so we want a GameObjectCollection. To add one, simply right click in your project view, and select Create > Collections > GameObject. We'll call this "CubesInScene"
+
+![](https://i.imgur.com/k2Nt4WS.png)
+
+Now we need to cubes to add themselves to the collection when created, and remove themselves when destroyed. Doing this is super simple, we just need to add the following short script to our cubes
+
+```csharp
+[SerializeField]
+private GameObjectCollection collection;
+
+private void OnEnable()
+{
+    collection.Add(gameObject);
+}
+private void OnDisable()
+{
+    collection.Remove(gameObject);
+}
+```
+
+Next, we need to drag the collection onto the component that's been added to our cube.
+
+![](https://i.imgur.com/Wcnz8sW.gif)
+
+Finally, we need to add our UI element. It should simply display the amount of items in our collection. To do so, we use the following script.
+
+```csharp
+[SerializeField]
+private Text textField;
+[SerializeField]
+private GameObjectCollection gameObjectCollection;
+
+private void Update()
+{
+    textField.text = $"There are {gameObjectCollection.Count} cubes in the scene.";
+}
+```
+
+We add this to our text element and, once again, simply drag the collection into the serialize field.
+
+![](https://i.imgur.com/bwmcw3A.gif)
+
+Great, let's test this!
+
+![](https://i.imgur.com/RjZEnG1.gif)
+
+Awesome!
+
+At this point you should have a good understand of how to use SO-A, and in which cases it's beneficial to use. For even more details, check out the [wiki](https://github.com/DanielEverland/ScriptableObject-Architecture/wiki) :)
