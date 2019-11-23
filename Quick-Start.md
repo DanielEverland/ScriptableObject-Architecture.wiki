@@ -2,11 +2,28 @@
 The first thing you should do, is ensure your Unity editor version is compatible with SO-A. You currently need Unity version **2017.3 or higher**
 
 # Installation Options
-There are three ways you can install SO-A, although using the package manager is highly recommended. It's recommended because updates through the asset store have to go through a manual verification system, which can take several days to complete, and manual installation can be tedious to update. The package manager allows you to get updates the second they're available, without the tediousness of having to manage assets manually. It also doesn't clutter your project window with SO-A assets, since they're kept in a separate view for all your other packages.
+There are three ways you can install SO-A. Here's a short guide that explains the pros and cons of each method
 
-* **Recommended:** [Unity Package Manager **(2018.1+)**](https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/_new#unity-package-manager-instructions)
-* [Unity Asset Store](https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/_new#unity-asset-store-instructions)
-* [Manual Installation](https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/_new#manual-installation)
+#### [Unity Package Manager **(2018.1+)**](https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/_new#unity-package-manager-instructions)
+ **+** Get updates as soon as they're ready.
+
+ **+** Has an in-editor manager for updates.
+
+ **+** Assets are kept in a separate section, which reduces clutter in project-view
+
+ **+/-** Assets will be locked, so you can't modify the source code in any way. Whether this is a good or bad thing is up to you
+
+ **-** Not properly supported until 2018.1
+
+#### [Unity Asset Store](https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/_new#unity-asset-store-instructions)
+ **+** Has an in-editor manager for updates.
+
+ **-** Updates can take several days to be published, due to manual verification step by Unity.
+
+#### [Manual Installation](https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/_new#manual-installation)
+ **-** Installation and updating can be tedious
+
+ **-** No in-editor way to check for updates.
 
 ## Unity Package Manager Instructions
 1. Ensure you're using Unity 2018.1 or higher
