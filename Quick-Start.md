@@ -91,3 +91,10 @@ There are three ways you can install SO-A. Here's a short guide that explains th
 # Tutorial
 **Under Construction**
 
+- Player (Variables - Max Health, Clamped Variables - Current Health, References)
+- Health UI (Events - OnDamagedEvent, decoupling)
+- Damage Indicator (Typed event)
+
+INCLUDE
+ - Runtime sets
+ - Automatic script generation
