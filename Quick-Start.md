@@ -10,7 +10,7 @@ The first thing you should do, is ensure your Unity editor version is compatible
 # Installation Instructions
 There are three ways you can install SO-A. Here's a short guide that explains the pros and cons of each method
 
-#### [Unity Package Manager **(2018.1+)**](https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/_new#unity-package-manager-instructions)
+#### [Unity Package Manager **(2018.1+)**](https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/Quick-Start#unity-package-manager-instructions)
  **+** Get updates as soon as they're ready.
 
  **+** Has an in-editor manager for updates.
@@ -21,12 +21,12 @@ There are three ways you can install SO-A. Here's a short guide that explains th
 
  **-** Not properly supported until 2018.1
 
-#### [Unity Asset Store](https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/_new#unity-asset-store-instructions)
+#### [Unity Asset Store](https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/Quick-Start#unity-asset-store-instructions)
  **+** Has an in-editor manager for updates.
 
  **-** Updates can take several days to be published, due to manual verification step by Unity.
 
-#### [Manual Installation](https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/_new#manual-installation)
+#### [Manual Installation](https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/Quick-Start#manual-installation-1)
  **-** Installation and updating can be tedious
 
  **-** No in-editor way to check for updates.
