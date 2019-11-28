@@ -4,13 +4,13 @@ Welcome to the ScriptableObject-Architecture wiki!
 If you're new to the package, I recommend reading the [Quick Start](https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/Quick-Start) guide.
 
 # Wiki Content
-ScriptableObject-Architecture concepts
-* [https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/Variables](Variables)
-* [https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/References](References)
-* [https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/Events](Events)
-* [https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/Event-Listeners](EventListeners)
-* [https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/Collection](Collections)
+**Fundamental Concepts**
+* [Variables](https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/Variables)
+* [References](https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/References)
+* [Events](https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/Events)
+* [Event Listeners](https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/Event-Listeners)
+* [Collections](https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/Collection)
 
-Advanced
-* [https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/Stacktrace-Window](StacktraceWindow)
-* [https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/Clamped-Variables](ClampedVariables)
+**Advanced**
+* [Stacktrace Window](https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/Stacktrace-Window)
+* [Clamped Variables](https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/Clamped-Variables)
