@@ -30,6 +30,11 @@ There are three ways you can install SO-A. Here's a short guide that explains th
 
  **-** No in-editor way to check for updates.
 
+#### [OpenUPM Installation](https://github.com/DanielEverland/ScriptableObject-Architecture/wiki/Quick-Start/_edit#openupm-installation-1)
+ **+** Install using a single command line command
+
+ **-** Requires Node.js and openupm-cli
+
 ## Unity Package Manager Instructions
 1. Ensure you're using Unity 2018.1 or higher
 2. Open your asset folder
@@ -88,9 +93,25 @@ There are three ways you can install SO-A. Here's a short guide that explains th
 
 ![](https://i.imgur.com/PXDoNWL.png)
 
-# Tutorial
-**Under Construction**
+## [OpenUPM](https://openupm.com/packages/com.danieleverland.scriptableobjectarchitecture/) Installation
+1. Ensure you've [installed OpenUPM](https://openupm.com/docs/getting-started.html)
+2. Open the command line on your OS
 
+![](https://i.imgur.com/aaE2wAT.png)
+
+3. Navigate to the root of your Unity project
+`cd C:\YourUnityProjectRoot`
+
+![](https://i.imgur.com/HgIrZIz.png)
+
+4. Run installation command
+`openupm add com.danieleverland.scriptableobjectarchitecture`
+
+![](https://i.imgur.com/3CsFpye.png)
+
+5. All done! Open Unity and it'll take care of the rest.
+
+# Tutorial
 Throughout this tutorial I'll take you through the step-by-step instructions for using the following features of ScriptableObject-Architecture
 
 * Variables
